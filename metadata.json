@@ -1,0 +1,6 @@
+{
+  "name": "Savi GBP AI",
+  "description": "AI-powered Google Business Profile Management & Local SEO Automation Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
